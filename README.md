@@ -10,11 +10,11 @@ An introduction is given e.g. in [O. Enge, C. Clauß, P. Schneider, P. Schwarz, 
 
 ## Current release
 
-Download [ComplexLib v1.0 (2009-05-18)](../../archive/v1.0.zip)
+Download ComplexLib v1.0 (2009-05-18)
 
 #### Release notes
 
-* [Version v1.0 (2009-05-18)](../../archive/v1.0.zip)
+* Version v1.0 (2009-05-18
  * First official release of ComplexLib.
  * This release is fully equivalent to the former library Complex Version 3.3 which was developed within the internal Fraunhofer project GENSIM.
 
@@ -42,3 +42,7 @@ and
 	79110 Freiburg
 	Germany
 	email: matthias.vetter@ise.fraunhofer.de
+
+## Github link
+
+For more information, see https://github.com/modelica-3rdparty/ComplexLib
